@@ -1,0 +1,4 @@
+Variable,Q1,Q3,IQR,Lower_Bound,Upper_Bound,Potential_Outliers,Outlier_Percentage
+Age,30.75,50.25,19.5,1.5,79.5,0,0.0
+MonthlyIncome,54352.0,115812.25,61460.25,-37838.375,208002.625,0,0.0
+YearsAtCompany,2.0,6.1,4.1,-4.1499999999999995,12.25,0,0.0

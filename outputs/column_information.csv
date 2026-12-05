@@ -1,0 +1,13 @@
+Column,Data_Type,Unique_Values,Missing_Values
+EmployeeID,str,500,0
+Age,int64,40,0
+Gender,str,3,0
+Department,str,6,0
+JobRole,str,6,0
+Education,str,4,0
+MonthlyIncome,int64,486,0
+JoiningDate,str,457,0
+YearsAtCompany,float64,81,0
+PerformanceRating,int64,5,0
+JobSatisfaction,int64,5,0
+Attrition,str,2,0

@@ -1,0 +1,5 @@
+,Age,Age,Age,Age,Age,Age,MonthlyIncome,MonthlyIncome,MonthlyIncome,MonthlyIncome,MonthlyIncome,MonthlyIncome,YearsAtCompany,YearsAtCompany,YearsAtCompany,YearsAtCompany,YearsAtCompany,YearsAtCompany,PerformanceRating,PerformanceRating,PerformanceRating,PerformanceRating,PerformanceRating,PerformanceRating,JobSatisfaction,JobSatisfaction,JobSatisfaction,JobSatisfaction,JobSatisfaction,JobSatisfaction
+,count,mean,median,std,min,max,count,mean,median,std,min,max,count,mean,median,std,min,max,count,mean,median,std,min,max,count,mean,median,std,min,max
+Attrition,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+No,252,40.39,41.0,11.4,21,60,252,82670.77,81230.0,36095.43,18149,149815,252,4.17,4.25,2.25,0.0,8.0,252,3.11,3.0,1.35,1,5,252,3.09,3.0,1.38,1,5
+Yes,248,41.27,42.0,11.68,21,60,248,85167.17,83907.5,37208.82,18790,149720,248,3.84,3.85,2.38,0.0,7.9,248,3.22,3.0,1.41,1,5,248,3.03,3.0,1.4,1,5

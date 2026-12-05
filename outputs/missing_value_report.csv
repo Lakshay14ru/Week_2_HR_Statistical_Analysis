@@ -1,0 +1,13 @@
+Column,Missing_Count,Missing_Percentage
+EmployeeID,0,0.0
+Age,0,0.0
+Gender,0,0.0
+Department,0,0.0
+JobRole,0,0.0
+Education,0,0.0
+MonthlyIncome,0,0.0
+JoiningDate,0,0.0
+YearsAtCompany,0,0.0
+PerformanceRating,0,0.0
+JobSatisfaction,0,0.0
+Attrition,0,0.0

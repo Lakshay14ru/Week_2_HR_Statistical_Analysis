@@ -1,0 +1,22 @@
+Variable,Category,Frequency,Percentage
+Gender,Other,188,37.6
+Gender,Male,157,31.4
+Gender,Female,155,31.0
+Department,IT,97,19.4
+Department,HR,94,18.8
+Department,Operations,82,16.4
+Department,Sales,82,16.4
+Department,Finance,77,15.4
+Department,Marketing,68,13.6
+JobRole,Software Engineer,97,19.4
+JobRole,HR Executive,94,18.8
+JobRole,Operations Analyst,82,16.4
+JobRole,Sales Executive,82,16.4
+JobRole,Financial Analyst,77,15.4
+JobRole,Marketing Manager,68,13.6
+Education,Bachelor's,139,27.8
+Education,PhD,127,25.4
+Education,Master's,119,23.8
+Education,Diploma,115,23.0
+Attrition,No,252,50.4
+Attrition,Yes,248,49.6

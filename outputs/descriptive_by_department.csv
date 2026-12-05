@@ -1,0 +1,9 @@
+,Age,Age,Age,Age,MonthlyIncome,MonthlyIncome,MonthlyIncome,MonthlyIncome,YearsAtCompany,YearsAtCompany,YearsAtCompany,YearsAtCompany,PerformanceRating,PerformanceRating,PerformanceRating,PerformanceRating,JobSatisfaction,JobSatisfaction,JobSatisfaction,JobSatisfaction
+,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std
+Department,,,,,,,,,,,,,,,,,,,,
+Finance,77,41.6,41.0,10.32,77,89179.47,88247.0,35359.09,77,3.8,4.1,2.3,77,3.21,3.0,1.32,77,3.1,3.0,1.39
+HR,94,40.98,41.5,11.68,94,78583.86,71337.5,39793.75,94,4.31,4.55,2.15,94,3.19,3.0,1.49,94,3.14,4.0,1.35
+IT,97,41.58,42.0,11.46,97,81517.67,82416.0,36910.59,97,4.02,4.0,2.21,97,3.09,3.0,1.44,97,3.04,3.0,1.35
+Marketing,68,40.75,43.0,11.77,68,88532.26,95800.5,37859.24,68,3.77,3.35,2.41,68,3.18,3.0,1.37,68,3.22,3.0,1.42
+Operations,82,40.39,40.0,11.93,82,89411.2,84067.0,32728.91,82,3.8,3.5,2.27,82,3.12,3.0,1.46,82,3.17,3.0,1.35
+Sales,82,39.55,38.5,12.16,82,78556.9,82416.0,35529.67,82,4.24,4.55,2.63,82,3.2,3.0,1.19,82,2.71,2.0,1.49

@@ -1,0 +1,6 @@
+Variable,Unique_Categories,Most_Frequent_Category,Most_Frequent_Count
+Gender,3,Other,188
+Department,6,IT,97
+JobRole,6,Software Engineer,97
+Education,4,Bachelor's,139
+Attrition,2,No,252
